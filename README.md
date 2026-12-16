@@ -250,13 +250,6 @@ Playwright 1.66.0; Chromium 160.0.8195.19 без окна (headless); окно 1
 В папке `allure-report` получается статический сайт, его можно открыть локально
 (`npm run report:open`) или разместить на GitHub Pages. В репозитории есть workflow
 `.github/workflows/allure-report.yml`, который после каждого push в `main` пересобирает отчёт
-из `runs/run-2/allure-results` и публикует его на GitHub Pages. Чтобы он заработал, включите
-Pages в настройках репозитория: Settings → Pages → Source → GitHub Actions. Ссылка на отчёт
-добавляется в документ после публикации.
+из `runs/run-2/allure-results` и публикует его на GitHub Pages.
 
-Отчёт собирается из папки `runs`, поэтому она должна лежать в репозитории целиком, вместе
-с `allure-results` обоих прогонов. В `.gitignore` игнорируются только одноимённые папки
-в корне проекта, результаты в `runs` git не отбрасывает. Если папки в репозитории нет,
-workflow останавливается на шаге «Check that the recorded results are committed».
-
-- Ссылка на отчёт Allure: ЗАПОЛНИТЬ после публикации.
+- Ссылка на отчёт Allure: https://kirdindaniil.github.io/lab7-playwrigh/#.
