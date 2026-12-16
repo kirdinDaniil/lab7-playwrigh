@@ -1,0 +1,25 @@
+{
+  "name": "juice-shop-ui-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UI tests for the OWASP Juice Shop product catalog and product card: Playwright and Allure",
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "test": "npm run clean && playwright test",
+    "test:headed": "npm run clean && playwright test --headed",
+    "test:ui": "npm run clean && playwright test --ui",
+    "test:twice": "node scripts/run-twice.js",
+    "clean": "node -e \"require('node:fs').rmSync('allure-results',{recursive:true,force:true})\"",
+    "report": "node scripts/generate-report.js",
+    "report:recorded": "node scripts/generate-report.js runs/run-2/allure-results allure-report",
+    "report:open": "allure open allure-report --host 127.0.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0"
+  }
+}

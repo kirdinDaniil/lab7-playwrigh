@@ -1,0 +1,6 @@
+{
+  "command": "npx playwright test",
+  "startedAt": "2026-12-15T02:05:32.587Z",
+  "finishedAt": "2026-12-15T02:06:01.586Z",
+  "exitCode": 0
+}

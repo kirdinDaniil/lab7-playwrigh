@@ -1,0 +1,8 @@
+# Generated folders of the project root. The patterns start with a slash so that they
+# do not touch the recorded results in runs/run-1/allure-results and runs/run-2/allure-results.
+/node_modules/
+/test-results/
+/.playwright/
+/allure-results/
+/allure-report/
+/playwright-report/

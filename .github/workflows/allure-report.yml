@@ -1,0 +1,43 @@
+# Builds the Allure report from the recorded second run and publishes it to GitHub Pages.
+# GitHub Pages must be enabled for the repository: Settings, Pages, Source, GitHub Actions.
+name: Publish Allure report
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check that the recorded results are committed
+        run: |
+          test -d runs/run-2/allure-results || {
+            echo "runs/run-2/allure-results is missing, the recorded results must be committed"
+            exit 1
+          }
+      - run: node scripts/generate-report.js runs/run-2/allure-results allure-report
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: allure-report
+      - id: deployment
+        uses: actions/deploy-pages@v4

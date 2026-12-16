@@ -1,0 +1,104 @@
+{
+  "catalog": {
+    "totalProducts": 46,
+    "firstProduct": "Apple Juice (1000ml)",
+    "lastProduct": "Woodruff Syrup \"Forest Master X-Treme\"",
+    "productForNewReviews": "Quince Juice (1000ml)",
+    "productWithoutReviews": "Raspberry Juice (1000ml)",
+    "withdrawnProducts": [
+      "Christmas Super-Surprise-Box (2014 Edition)",
+      "Rippertuer Special Juice",
+      "OWASP Juice Shop Sticker (2015/2016 design)",
+      "Juice Shop Artwork",
+      "Global OWASP WASPY Award 2017 Nomination",
+      "OWASP Juice Shop Sweden Tour 2017 Sticker Sheet (Special Edition)",
+      "Juice Shop Adversary Trading Card (Common)",
+      "Juice Shop Adversary Trading Card (Super Rare)",
+      "20th Anniversary Celebration Ticket",
+      "DSOMM & Juice Shop User Day Ticket"
+    ]
+  },
+  "products": {
+    "Apple Juice (1000ml)": {
+      "price": 1.99,
+      "description": "The all-time classic.",
+      "image": "apple_juice.jpg",
+      "reviews": [
+        { "author": "admin@juice-sh.op", "message": "One of my favorites!" },
+        { "author": "basil@juice-sh.op", "message": "Great! We'll have an apple party. Everyone brings an apple and - STUFFS IT DOWN EACH OTHER'S THROAT!" }
+      ]
+    },
+    "Eggfruit Juice (500ml)": {
+      "price": 8.99,
+      "description": "Now with even more exotic flavour.",
+      "reviews": [
+        { "author": "admin@juice-sh.op", "message": "I bought it, would buy again. 5/7" }
+      ]
+    },
+    "Raspberry Juice (1000ml)": {
+      "price": 4.99,
+      "description": "Made from blended Raspberry Pi, water and sugar.",
+      "reviews": []
+    },
+    "Quince Juice (1000ml)": {
+      "price": 4.99,
+      "reviews": []
+    },
+    "Lemon Juice (500ml)": {
+      "price": 2.99
+    },
+    "Melon Bike (Comeback-Product 2018 Edition)": {
+      "price": 2999,
+      "quantity": 3
+    },
+    "OWASP Juice Shop Mug": {
+      "price": 21.99
+    },
+    "Woodruff Syrup \"Forest Master X-Treme\"": {
+      "price": 6.99
+    },
+    "Fruit Press": {
+      "price": 89.99
+    },
+    "OWASP Juice Shop-CTF Velcro Patch": {
+      "price": 2.92,
+      "quantity": 5
+    },
+    "Juice Shop \"Permafrost\" 2020 Edition": {
+      "price": 9999.99,
+      "quantity": 1
+    },
+    "Best Juice Shop Salesman Artwork": {
+      "price": 5000,
+      "quantity": 1
+    },
+    "OWASP Juice Shop Card (non-foil)": {
+      "price": 1000,
+      "quantity": 3
+    },
+    "OWASP Juice Shop LEGO™ Tower": {
+      "price": 799,
+      "quantity": 3
+    },
+    "OWASP Snakes and Ladders - Web Applications": {
+      "price": 0.01,
+      "quantity": 8
+    },
+    "OWASP Snakes and Ladders - Mobile Apps": {
+      "price": 0.01,
+      "quantity": 0
+    },
+    "OWASP Juice Shop Holographic Sticker": {
+      "price": 2,
+      "quantity": 0
+    },
+    "OWASP Juice Shop Coaster (10pcs)": {
+      "price": 19.99,
+      "quantity": 0
+    },
+    "OWASP Juice Shop \"King of the Hill\" Facemask": {
+      "price": 13.49,
+      "quantity": 0
+    }
+  }
+}
